@@ -1,0 +1,20 @@
+# 新建/编辑 .gitignore 文件，放入仓库根目录
+# Python 编译缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python egg 包信息
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 数据文件（若体积大/无需版本控制）
+*.pkl
+raw_date/*.csv
+raw_date/*.do
+
+# 其他临时文件
+*.tmp
+*.cache
